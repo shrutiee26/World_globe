@@ -20,4 +20,4 @@ Add search functionality
 Add country flags
 Add population and geographical data
 Add animations and additional interactions
-Shruti Chaudhari
+
